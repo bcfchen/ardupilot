@@ -2,33 +2,66 @@
   "updated": "2026-12-02",
   "runs": 1,
   "upstream_master_checked": "ed68f4e6aa8e8657f524dfa33469372694758793",
-  "notes": "Run 1 (2026-12-02): WebFetch was refused (PROVENANCE_REQUIRED, permission prompt not answered in a scheduled run), so PR pages, human comments and AP-Review reports were NOT read. AP-Review numbers below are the baseline from the task prompt, not read by a run. Open state was inferred: upstream refs/pull/<n>/head equals fork head and master has none of the PR commits.",
+  "notes": "Run 1 (2026-12-02): WebFetch was refused (PROVENANCE_REQUIRED, permission prompt not answered in a scheduled run), so PR pages, human comments and AP-Review reports were NOT read. AP-Review numbers below are the baseline from the task prompt, not read by a run. Open state was inferred: upstream refs/pull/<n>/head equals fork head and master has none of the PR commits. Later in run 1 (Beck present): GitHub search (gh api search/issues) works for upstream and gave state/labels/comment counts; comment text only as search fragments. WebFetch of github.com returned a stale cached page (head 46161ef). firmware.ardupilot.org AP-Review pages refused by WebFetch: robots_disallowed.",
   "prs": {
     "34659": {
       "branch": "sitl-gps-type100-faults",
       "head": "b9668129909307cf0268533466b5aabe138cebb4",
-      "state": "open (inferred via git, page not read)",
+      "state": "open (search, 2026-12-02)",
       "conflict_with_master": false,
       "ci_reported_for_head": null,
       "ci_note": "in progress at run 1; Macos Build workflow failed only because macOS runners were unavailable (jobs not acquired by a hosted runner), not a code failure",
-      "apreview_reports_read": [1, 2, 3, 4, 5],
+      "apreview_reports_read": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "apreview_note": "1-5 from task baseline (report 5: ACCEPT at 9e4df49); 6+ not checked in run 1",
       "human_comments_reported": [],
       "human_comments_checked": false,
-      "fix_attempts": {}
+      "fix_attempts": {},
+      "labels": [
+        "Copter",
+        "SITL",
+        "CI",
+        "Python",
+        "AIReview"
+      ],
+      "comment_count": 10,
+      "comment_ids_seen": [
+        6030719646,
+        6104288697,
+        6105675475,
+        6117135654,
+        6681193042
+      ],
+      "latest_comment_id_seen": 6681193042
     },
     "34888": {
       "branch": "sim-gps-hpos-err",
       "head": "988ed9e8aa8d2a6da045d3be1df8cdac7c78ddf9",
-      "state": "open (inferred via git, page not read)",
+      "state": "open, not draft (search, 2026-12-02)",
       "conflict_with_master": false,
       "ci_reported_for_head": null,
       "ci_note": "in progress at run 1",
       "apreview_reports_read": [],
       "apreview_note": "none per task baseline; 1+ not checked in run 1",
       "human_comments_reported": [],
-      "human_comments_checked": false,
-      "fix_attempts": {}
+      "human_comments_checked": true,
+      "fix_attempts": {},
+      "labels": [
+        "Copter",
+        "SITL",
+        "CI",
+        "Python"
+      ],
+      "comment_count": 1,
+      "comment_ids_seen": [
+        6406629690
+      ],
+      "comment_note": "only comment is the github-actions size table (built from 87c0fbf); no human comments, no AP-Review"
     }
   }
 }
