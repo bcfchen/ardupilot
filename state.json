@@ -1,16 +1,20 @@
 {
-  "updated": "2026-12-02",
-  "runs": 1,
+  "updated": "2026-12-02 (run 2)",
+  "runs": 2,
   "upstream_master_checked": "ed68f4e6aa8e8657f524dfa33469372694758793",
-  "notes": "Run 1 (2026-12-02): WebFetch was refused (PROVENANCE_REQUIRED, permission prompt not answered in a scheduled run), so PR pages, human comments and AP-Review reports were NOT read. AP-Review numbers below are the baseline from the task prompt, not read by a run. Open state was inferred: upstream refs/pull/<n>/head equals fork head and master has none of the PR commits. Later in run 1 (Beck present): GitHub search (gh api search/issues) works for upstream and gave state/labels/comment counts; comment text only as search fragments. WebFetch of github.com returned a stale cached page (head 46161ef). firmware.ardupilot.org AP-Review pages refused by WebFetch: robots_disallowed.",
+  "notes": "Run 1 (2026-12-02): WebFetch was refused (PROVENANCE_REQUIRED, permission prompt not answered in a scheduled run), so PR pages, human comments and AP-Review reports were NOT read. AP-Review numbers below are the baseline from the task prompt, not read by a run. Open state was inferred: upstream refs/pull/<n>/head equals fork head and master has none of the PR commits. Later in run 1 (Beck present): GitHub search (gh api search/issues) works for upstream and gave state/labels/comment counts; comment text only as search fragments. WebFetch of github.com returned a stale cached page (head 46161ef). firmware.ardupilot.org AP-Review pages refused by WebFetch: robots_disallowed. Run 2 (2026-12-02): WebFetch of the PR pages refused again (PROVENANCE_REQUIRED, no one to answer the prompt). gh api on ArduPilot/ardupilot refused (repo not attached to the scheduled task). Search API used for state/comment counts/review status; it hit the secondary rate limit after ~10 queries, so keep search calls few. AP-Review reports not readable (firmware.ardupilot.org robots-disallowed in run 1).",
   "prs": {
     "34659": {
       "branch": "sitl-gps-type100-faults",
       "head": "b9668129909307cf0268533466b5aabe138cebb4",
-      "state": "open (search, 2026-12-02)",
+      "state": "open, not draft (search, run 2)",
       "conflict_with_master": false,
-      "ci_reported_for_head": null,
-      "ci_note": "in progress at run 1; Macos Build workflow failed only because macOS runners were unavailable (jobs not acquired by a hosted runner), not a code failure",
+      "ci_reported_for_head": {
+        "head": "b9668129909307cf0268533466b5aabe138cebb4",
+        "result": "success",
+        "reported": "run 2, 2026-12-02"
+      },
+      "ci_note": "all 26 fork workflows finished: 108 check runs success, 1 skipped (QURT Build), 2 cancelled (Macos Build jobs never got a macOS runner; not a code failure). Flash size summary is PR-only, not visible on the fork.",
       "apreview_reports_read": [
         1,
         2,
@@ -37,15 +41,21 @@
         6117135654,
         6681193042
       ],
-      "latest_comment_id_seen": 6681193042
+      "latest_comment_id_seen": 6681193042,
+      "reviews_search": "review:none (no approved / changes_requested), run 2",
+      "search_updated_at": "2026-12-02T10:03:03Z"
     },
     "34888": {
       "branch": "sim-gps-hpos-err",
       "head": "988ed9e8aa8d2a6da045d3be1df8cdac7c78ddf9",
-      "state": "open, not draft (search, 2026-12-02)",
+      "state": "open, not draft (search, run 2)",
       "conflict_with_master": false,
-      "ci_reported_for_head": null,
-      "ci_note": "in progress at run 1",
+      "ci_reported_for_head": {
+        "head": "988ed9e8aa8d2a6da045d3be1df8cdac7c78ddf9",
+        "result": "success",
+        "reported": "run 2, 2026-12-02"
+      },
+      "ci_note": "all 26 fork workflows finished: 108 check runs success, 1 skipped (QURT Build), 2 cancelled (Macos Build jobs never got a macOS runner; not a code failure). Flash size summary is PR-only, not visible on the fork.",
       "apreview_reports_read": [],
       "apreview_note": "none per task baseline; 1+ not checked in run 1",
       "human_comments_reported": [],
@@ -61,7 +71,9 @@
       "comment_ids_seen": [
         6406629690
       ],
-      "comment_note": "only comment is the github-actions size table (built from 87c0fbf); no human comments, no AP-Review"
+      "comment_note": "only comment is the github-actions size table (built from 87c0fbf); no human comments, no AP-Review",
+      "reviews_search": "review:none (no approved / changes_requested), run 2",
+      "search_updated_at": "2026-12-02T10:15:00Z"
     }
   }
 }
