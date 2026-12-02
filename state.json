@@ -1,0 +1,34 @@
+{
+  "updated": "2026-12-02",
+  "runs": 1,
+  "upstream_master_checked": "ed68f4e6aa8e8657f524dfa33469372694758793",
+  "notes": "Run 1 (2026-12-02): WebFetch was refused (PROVENANCE_REQUIRED, permission prompt not answered in a scheduled run), so PR pages, human comments and AP-Review reports were NOT read. AP-Review numbers below are the baseline from the task prompt, not read by a run. Open state was inferred: upstream refs/pull/<n>/head equals fork head and master has none of the PR commits.",
+  "prs": {
+    "34659": {
+      "branch": "sitl-gps-type100-faults",
+      "head": "b9668129909307cf0268533466b5aabe138cebb4",
+      "state": "open (inferred via git, page not read)",
+      "conflict_with_master": false,
+      "ci_reported_for_head": null,
+      "ci_note": "in progress at run 1; Macos Build workflow failed only because macOS runners were unavailable (jobs not acquired by a hosted runner), not a code failure",
+      "apreview_reports_read": [1, 2, 3, 4, 5],
+      "apreview_note": "1-5 from task baseline (report 5: ACCEPT at 9e4df49); 6+ not checked in run 1",
+      "human_comments_reported": [],
+      "human_comments_checked": false,
+      "fix_attempts": {}
+    },
+    "34888": {
+      "branch": "sim-gps-hpos-err",
+      "head": "988ed9e8aa8d2a6da045d3be1df8cdac7c78ddf9",
+      "state": "open (inferred via git, page not read)",
+      "conflict_with_master": false,
+      "ci_reported_for_head": null,
+      "ci_note": "in progress at run 1",
+      "apreview_reports_read": [],
+      "apreview_note": "none per task baseline; 1+ not checked in run 1",
+      "human_comments_reported": [],
+      "human_comments_checked": false,
+      "fix_attempts": {}
+    }
+  }
+}
